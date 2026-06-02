@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+
+configs/local_paths.yaml
+
+data/
+checkpoints/
+results/
+
+*.pt
+*.pth
+*.ckpt
+.DS_Store
